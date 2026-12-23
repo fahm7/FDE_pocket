@@ -196,7 +196,7 @@ Why this order: version 2 is small so that version 3 comes sooner.
 | # | Task | Version | Status |
 |---|---|---|---|
 | 1 | Public skeleton folder, kept separate from the private vault | 1 | Done |
-| 2 | First commit and push to GitHub | 1 | In progress |
+| 2 | First commit and push to GitHub | 1 | Done |
 | 3 | Three-minute demo, including one failure and its fix | 1 | To do |
 | 4 | Ten more exam questions, to reach 20 | 2 | To do |
 | 5 | The ingest tool | 2 | To do. Masterplan in Part 4 |

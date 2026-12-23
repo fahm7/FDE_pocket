@@ -3,6 +3,7 @@
 
 One line per change or per day, newest first: date · what happened.
 
+- 2026-12-23 · First push. FDE_pocket_public became a git repository and went up as the public repository github.com/fahm7/FDE_pocket, 24 files, one commit. Checked before pushing: me.md, now.md and progress.md are blank templates, raw/ and Clippings/ hold only placeholder notes, no email or salary anywhere. Commit identity uses the GitHub no-reply address.
 - 2026-12-22 · Baseline done. Asked all ten eval questions in one message in a Claude incognito chat (web search and Google Drive on, no vault). Result: 2 right out of 10, against 10 out of 10 with the vault. The 2 it got right are the trap questions (3 and 7), where "not known" is correct. On question 5 it gave a confident wrong date (May 7) from an old file in Drive. Before column filled in eval/questions.md.
 - 2026-12-22 · README rewritten: who it is for, the problem, the two jobs (gatekeeper and answerer), how it works in four steps, the eval result with honest notes, the two failures fixed, and a roadmap from version 1 to 4. The file table was kept.
 - 2026-12-22 · New folder resources/ for images and supporting files. Moved 4 images in and set it as the default place for new attachments. Added it to the folder table in AGENTS.md and README.md: the brain may read it, never change it.
